@@ -4,91 +4,132 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Melodia</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Paleta de cores 
+                        rose: '#BF6F84', // cor principal
+                        pink: '#F294C0',
+                        navy: '#4C4E73',
+                        ice: '#D0EFF2',
+                        dark: '#0D0D0D',
+                    },
+                    fontFamily: {
+                        display: ['Playfair Display', 'serif'],
+                        body: ['DM Sans', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        glow: '0 8px 30px rgba(191,111,132,0.4)',
+                        glowLg: '0 14px 40px rgba(242,148,192,0.5)',
+                        soft: '0 6px 24px rgba(191,111,132,0.35)',
+                        softLg: '0 10px 32px rgba(242,148,192,0.45)',
+                    },
+                },
+            },
+        }
+    </script>
 </head>
-<body>
+<body class="overflow-x-hidden bg-dark font-body text-white antialiased">
     <header>
-        <nav id="navbar">
-            <span>
+        <nav id="navbar"class="fixed inset-x-0 top-0 z-50 flex items-center justify-between px-6 py-5 transition duration-300 md:px-10 lg:px-16">
+            <span class="bg-gradient-to-br from-pinkbrand to-rosebrand bg-clip-text font-display text-2xl font-black tracking-tight text-transparent">
                 ♫ Melodia
             </span>
-            <ul>
-                <li><a href="#beneficios" class="text-sm font-normal tracking-[0.02em] text-white/70 transition hover:text-pinkbrand">Benefícios</a></li>
-                <li><a href="#funcionalidades" class="text-sm font-normal tracking-[0.02em] text-white/70 transition hover:text-pinkbrand">Funcionalidades</a></li>
-                <li><a href="#depoimentos" class="text-sm font-normal tracking-[0.02em] text-white/70 transition hover:text-pinkbrand">Depoimentos</a></li>
-                <li><a href="#contato" class="text-sm font-normal tracking-[0.02em] text-white/70 transition hover:text-pinkbrand">Contato</a></li>
+            <ul class="hidden items-center gap-8 md:flex">
+                <li><a href="#beneficios" class="text-sm tracking-wide text-white/70 transition-colors hover:text-pink">Benefícios</a></li>
+                <li><a href="#funcionalidades"class="text-sm tracking-wide text-white/70 transition-colors hover:text-pink">Funcionalidades</a></li>
+                <li><a href="#depoimentos" class="text-sm tracking-wide text-white/70 transition-colors hover:text-pink">Depoimentos</a></li>
+                <li><a href="#contato" class="text-sm tracking-wide text-white/70 transition-colors hover:text-pink">Contato</a></li>
             </ul>
-            <a href="#contato">
+            <a href="#contato" class="rounded-full bg-rose px-5 py-2 text-sm font-medium text-white transition-transform transition-colors hover:-translate-y-0.5 hover:bg-pink">
                 Ouvir Agora
             </a>
         </nav>
     </header>
     <main>
-        <section id="hero">
-            <div class="relative z-[1] w-full">
-                <div>✦ Novo — versão 2.0 disponível</div>
-                <h1>
+        <section id="hero" class="relative flex min-h-screen items-center justify-center overflow-hidden px-6 pb-20 pt-32 text-center md:px-10 lg:px-16">
+            <div class="pointer-events-none absolute -left-24 -top-24 h-[30rem] w-[30rem] rounded-full bg-[rgba(191,111,132,0.25)] blur-3xl"></div>
+            <div class="pointer-events-none absolute -left-24 -top-24 h-[30rem] w-[30rem] rounded-full bg-[rgba(191,111,132,0.25)] blur-3xl"></div>
+            <div class="pointer-events-none absolute -left-24 -top-24 h-[30rem] w-[30rem] rounded-full bg-[rgba(191,111,132,0.25)] blur-3xl"></div>
+            <div class="relative z-10 w-full">
+                <div class="mb-6 inline-block rounded-full border border-rosebrand px-4 py-1 text-xs font-medium uppercase tracking-wider text-pinkbrand">✦ Novo — versão 2.0 disponível</div>
+                <h1 class="mb-6 font-display text-[clamp(3rem,8vw,6rem)] font-black leading-none tracking-tight">
                     <span>Sua Música, </span>
                     <span>Seu Estilo.</span>
                 </h1>
-                <p>Descubra artistas, crie playlists personalizadas e ouça com qualidade de som superior. A experiência musical que você merece.</p>
+                <p class="mx-auto mb-10 max-w-xl text-lg leading-7 text-white/60">Descubra artistas, crie playlists personalizadas e ouça com qualidade de som superior. A experiência musical que você merece.</p>
 
-                <div>
-                    <a href="#contato">
-                        <i></i> Ouvir Agora
+                <div class="flex flex-wrap items-center justify-center gap-4">
+                    <a href="#contato" class="inline-flex items-center rounded-full bg-gradient-to-br from-rose to-pink px-9 py-4 text-base font-medium text-white shadow-glow transition-transform transition-shadow hover:-translate-y-0.5 hover:shadow-glowLg">
+                        <i class="fa-solid fa-play mr-2"></i> Ouvir Agora
                     </a>
-                    <a href="#funcionalidades">
-                        <i></i> Saiba Mais
+                    <a href="#funcionalidades" class="inline-flex items-center rounded-full bg-white/10 px-9 py-4 text-base font-medium text-white backdrop-blur-sm transition-transform transition-shadow hover:-translate-y-0.5 hover:shadow-glowLg">
+                        <i class="fa-solid fa-circle-info mr-2"></i> Saiba Mais
                     </a>
                 </div>
 
-                <iframe id="sc-iframe" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/musicas-sem-copyright1&auto_play=false&hide_related=false&show_comments=false&show_user=true&show_reposts=false&visual=false&color=%23BF6F84" frameborder="0"></iframe>
+                <iframe id="sc-iframe" 
+                class="hidden" 
+                src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/musicas-sem-copyright1&auto_play=false&hide_related=false&show_comments=false&show_user=true&show_reposts=false&visual=false&color=%23BF6F84" width="100%"
+                height="166"
+                scrolling="no"
+                frameborder="no"
+                allow="autoplay"></iframe>
                 <!-- DIV TOCAR MÚSICA/PRINCIPAL -->
-                <div>
-                    <div>
-                        <div id="sc-dot"></div>
-                        <span>Tocando agora · Suas Músicas</span>
-                        <a href="https://soundcloud.com/musicas-sem-copyright1">Ver no SoundCloud ↗</a>
+                <div class="fade-up mx-auto mt-14 max-w-lg rounded-2xl border border-rose/30 bg-navy/25 p-7 backdrop-blur-md">
+                    <!-- Div soundcloud -->
+                    <div class="mb-5 flex items-center gap-3">
+                        <div id="sc-dot" class="h-2 w-2 animate-pulseDot rounded-full bg-pink"></div>
+                        <span class="text-xs uppercase tracking-wider text-white/40">Tocando agora · Suas Músicas</span>
+                        <a href="https://soundcloud.com/musicas-sem-copyright1" target="_blank" class="ml-auto text-xs text-white/30 transition-colors hover:text-pinkbrand">Ver no SoundCloud ↗</a>
                     </div>
 
                     <div>
-                        <div>
-                            <div id="cp-art">
+                        <div class="mb-5 flex items-center gap-4">
+                            <div id="cp-art" class="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-gradient-to-br from-rosebrand to-navybrand text-xl">
                                 <span id="cp-art-emoji">🎵</span>
-                                <img id="cp-art-img" src="" alt=""/>
+                                <img id="cp-art-img" src="" alt=""  class="hidden h-full w-full rounded-[10px] object-cover"/>
                             </div>
-                            <div>
-                                <div id="cp-nome">Carregando...</div>
-                                <div id="cp-artista">musicas-sem-interrupições</div>
+                            <div class="min-w-0 flex-1 text-left">
+                                <div id="cp-nome" class="truncate text-sm font-semibold md:text-base">Carregando...</div>
+                                <div id="cp-artista"  class="mt-1 text-xs text-white/45">musicas-sem-interrupições</div>
                             </div>
-                            <div id="cp-dur">--:--</div>
+                            <div id="cp-dur" class="shrink-0 text-xs text-white/30">--:--</div>
                         </div>
                         
-                        <div id="cp-progresso-bar">
-                            <div>
-                                <div id="cp-fill"></div>
+                        <div id="cp-progresso-bar" class="mb-4 cursor-pointer">
+                            <div class="relative h-1 overflow-hidden rounded-full bg-white/10">
+                                <div id="cp-fill" class="h-full w-0 rounded-full bg-gradient-to-r from-rose to-pink transition-[width] duration-500 ease-linear"></div>
                             </div>
                             <div class="mt-1 flex justify-between">
-                                <span id="cp-cur">0:00</span>
-                                <span id="cp-total">0:00</span>
+                                <span id="cp-cur" class=class="text-xs text-white/30">0:00</span>
+                                <span id="cp-total" class="text-xs text-white/30">0:00</span>
                             </div>
                         </div>
 
-                        <div>
+                        <div class="flex items-center justify-between">
                             <div class="flex items-center gap-2">
-                                <i></i>
-                                <input id="cp-vol" type="range"/>
+                                <i class="fa-solid fa-volume-low text-[0.85rem] text-white/35"></i>
+                                <input id="cp-vol" type="range" min="0" max="100" value="80" class="h-[3px] w-20 cursor-pointer appearance-none rounded-full bg-white/10"/>
                             </div>
 
-                            <div>
-                                <button id="cp-prev" title="Música anterior"><i></i></button>
-                                <button id="cp-playbtn"><i id="cp-play-icon"></i></button>
-                                <button id="cp-next" title="Próxima"><i></i></button>
+                            <div class="mb-4 flex items-center justify-center gap-6 md:mb-0">
+                                <button id="cp-prev" title="Música anterior" class="bg-transparent p-0 text-base text-white/45 transition-transform transition-colors hover:scale-110 hover:text-pinkbrand"><i class="fa-solid fa-backward-step"></i></button>
+                                <button id="cp-playbtn" class="flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-rose to-pink text-white shadow-glow transition-transform transition-shadow hover:scale-105 hover:shadow-glowLg"><i id="cp-play-icon" class="fa-solid fa-play"></i></button>
+                                <button id="cp-next" title="Próxima" class="border-none bg-transparent p-0 text-base text-white/45 transition hover:scale-110 hover:text-pink"><i class="fa-solid fa-forward-step"></i></button>
                             </div>
                             <div class="w-24"></div>
                         </div>
-                        <div id="cp-playlist">
-                            <div><i></i> Carregando playlist...</div>
+                        <div id="cp-playlist" class="playlist-scroll mt-4 max-h-44 overflow-y-auto border-t border-white/10 pt-4">
+                            <div class="py-4 text-center text-[0.8rem] text-white/30"><i class="fa-solid fa-spinner fa-spin"></i> Carregando playlist...</div>
                         </div>
                     </div>
                 </div>
