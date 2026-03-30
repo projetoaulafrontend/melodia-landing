@@ -8,6 +8,30 @@ body::before {
     opacity: 0.5;
 }
 
+.fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.playlist-scroll::-webkit-scrollbar {
+    width: 3px;
+}
+
+.playlist-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.playlist-scroll::-webkit-scrollbar-thumb {
+    background: #BF6F84;
+    border-radius: 9999px;
+}
+
 input[type='range']::-webkit-slider-thumb {
     -webkit-appearance: none;
     appearance: none;
