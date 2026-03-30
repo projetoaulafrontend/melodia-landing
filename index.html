@@ -23,6 +23,79 @@
             </a>
         </nav>
     </header>
+    <main>
+        <section id="hero">
+            <div class="relative z-[1] w-full">
+                <div>✦ Novo — versão 2.0 disponível</div>
+                <h1>
+                    <span>Sua Música, </span>
+                    <span>Seu Estilo.</span>
+                </h1>
+                <p>Descubra artistas, crie playlists personalizadas e ouça com qualidade de som superior. A experiência musical que você merece.</p>
+
+                <div>
+                    <a href="#contato">
+                        <i></i> Ouvir Agora
+                    </a>
+                    <a href="#funcionalidades">
+                        <i></i> Saiba Mais
+                    </a>
+                </div>
+
+                <iframe id="sc-iframe" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/musicas-sem-copyright1&auto_play=false&hide_related=false&show_comments=false&show_user=true&show_reposts=false&visual=false&color=%23BF6F84" frameborder="0"></iframe>
+                <!-- DIV TOCAR MÚSICA/PRINCIPAL -->
+                <div>
+                    <div>
+                        <div id="sc-dot"></div>
+                        <span>Tocando agora · Suas Músicas</span>
+                        <a href="https://soundcloud.com/musicas-sem-copyright1">Ver no SoundCloud ↗</a>
+                    </div>
+
+                    <div>
+                        <div>
+                            <div id="cp-art">
+                                <span id="cp-art-emoji">🎵</span>
+                                <img id="cp-art-img" src="" alt=""/>
+                            </div>
+                            <div>
+                                <div id="cp-nome">Carregando...</div>
+                                <div id="cp-artista">musicas-sem-interrupições</div>
+                            </div>
+                            <div id="cp-dur">--:--</div>
+                        </div>
+                        
+                        <div id="cp-progresso-bar">
+                            <div>
+                                <div id="cp-fill"></div>
+                            </div>
+                            <div class="mt-1 flex justify-between">
+                                <span id="cp-cur">0:00</span>
+                                <span id="cp-total">0:00</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <i></i>
+                                <input id="cp-vol" type="range"/>
+                            </div>
+
+                            <div>
+                                <button id="cp-prev" title="Música anterior"><i></i></button>
+                                <button id="cp-playbtn"><i id="cp-play-icon"></i></button>
+                                <button id="cp-next" title="Próxima"><i></i></button>
+                            </div>
+                            <div class="w-24"></div>
+                        </div>
+                        <div id="cp-playlist">
+                            <div><i></i> Carregando playlist...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
 
     
 </body>
