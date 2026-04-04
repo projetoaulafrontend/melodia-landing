@@ -3,6 +3,16 @@
 O **Melodia** é uma landing page interativa para uma plataforma musical, desenvolvida com foco em uma experiência visual moderna, elegante e imersiva.  
 O projeto apresenta uma interface responsiva, seções institucionais e um player integrado ao **SoundCloud**, permitindo exibir playlist, controlar reprodução, volume e progresso das músicas.
 
+---
+
+## 👥 Equipe
+
+- **Giovanna Oliveira Ferreira Dias** — RM: 566647  
+- **Maria Laura Druzeic** — RM: 566634  
+- **Marianne Mukai Nishikawa** — RM: 568001
+
+---
+
 ## ✨ Objetivo do projeto
 
 Criar uma página atrativa para divulgar uma plataforma de música com:
